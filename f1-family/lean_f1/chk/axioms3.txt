@@ -1,0 +1,185 @@
+== 2026-11-28 20:25:13 B239
+F1.Gen3.B239.all : ∀ (c : F1.Fam.B239.Case),
+  c ∈ F1.Fam.B239.allCases → F1.G.Holds (F1.Fam.B239.rule c) (F1.Fam.B239.cons c)
+'F1.Gen3.B239.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/B239.lean + F1/Gen3/B239/: 0
+== 2026-11-28 20:39:53 EraA240
+F1.Gen3.EraA240.all : ∀ (c : F1.Fam.EraA240.Case),
+  c ∈ F1.Fam.EraA240.allCases → F1.G.Holds (F1.Fam.EraA240.rule c) (F1.Fam.EraA240.cons c)
+'F1.Gen3.EraA240.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/EraA240.lean + F1/Gen3/EraA240/: 0
+== 2026-11-28 20:40:14 R228S
+F1.Gen3.R228S.all : ∀ (c : Int × Int × Int),
+  c ∈ F1.Fam.Round228.allCasesSlack → F1.G.Holds (F1.Fam.Round228.ruleSlack c) (F1.Fam.Round228.consSlack c)
+'F1.Gen3.R228S.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Round228.lean + F1/Gen3/R228S/: 0
+== 2026-11-28 20:51:28 R228L
+F1.Gen3.R228L.all : ∀ (c : Int × Int),
+  c ∈ F1.Fam.Round228.allCasesLine → F1.G.Holds (F1.Fam.Round228.ruleLine c) (F1.Fam.Round228.consLine c)
+'F1.Gen3.R228L.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Round228.lean + F1/Gen3/R228L/: 0
+== 2026-11-28 21:53:07 EraU240R
+F1.Gen3.EraU240R.all : ∀ (c : F1.Fam.EraU240.Case),
+  c ∈ F1.Fam.EraU240.allCasesR → F1.G.Holds (F1.Fam.EraU240.rule c) (F1.Fam.EraU240.consR c)
+'F1.Gen3.EraU240R.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/EraU240.lean + F1/Gen3/EraU240R/: 0
+== 2026-11-29 03:24:00 B241
+F1.Gen3.B241.all : ∀ (c : F1.Fam.B241.Case),
+  c ∈ F1.Fam.B241.allCases → F1.G.Holds (F1.Fam.B241.rule c) (F1.Fam.B241.cons c)
+'F1.Gen3.B241.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/B241.lean + F1/Gen3/B241/: 0
+== 2026-11-29 04:24:12 R228B
+F1.Gen3.R228B.all : ∀ (c : Int × Int × Int),
+  c ∈ F1.Fam.Round228.allCasesBand → F1.G.Holds (F1.Fam.Round228.ruleBand c) (F1.Fam.Round228.consBand c)
+'F1.Gen3.R228B.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Round228.lean + F1/Gen3/R228B/: 0
+== 2026-11-29 06:42:54 EraU240
+F1.Gen3.EraU240.all : ∀ (c : F1.Fam.EraU240.Case),
+  c ∈ F1.Fam.EraU240.allCases → F1.G.Holds (F1.Fam.EraU240.rule c) (F1.Fam.EraU240.cons c)
+'F1.Gen3.EraU240.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/EraU240.lean + F1/Gen3/EraU240/: 0
+== 2026-11-29 06:43:04 B44 Top235 Base235 B238
+F1.Gen3.B44.all : ∀ (c : F1.Fam.B44.Case), c ∈ F1.Fam.B44.allCases → F1.G.Holds (F1.Fam.B44.rule c) (F1.Fam.B44.cons c)
+'F1.Gen3.B44.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.Top235.all : ∀ (c : F1.Fam.Top235.Case),
+  c ∈ F1.Fam.Top235.allCases → F1.G.Holds (F1.Fam.Top235.rule c) (F1.Fam.Top235.cons c)
+'F1.Gen3.Top235.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.Base235.all : ∀ (c : F1.Fam.Base235.Case),
+  c ∈ F1.Fam.Base235.allCases → F1.G.Holds (F1.Fam.Base235.rule c) (F1.Fam.Base235.cons c)
+'F1.Gen3.Base235.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.B238.all : ∀ (c : F1.Fam.B238.Case),
+  c ∈ F1.Fam.B238.allCases → F1.G.Holds (F1.Fam.B238.rule c) (F1.Fam.B238.cons c)
+'F1.Gen3.B238.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/B44.lean + F1/Gen3/B44/: 0
+forbidden-token files in F1/Fam/Top235.lean + F1/Gen3/Top235/: 0
+forbidden-token files in F1/Fam/Base235.lean + F1/Gen3/Base235/: 0
+forbidden-token files in F1/Fam/B238.lean + F1/Gen3/B238/: 0
+== 2026-11-29 07:10:47 End242R
+F1.Gen3.End242R.all : ∀ (c : F1.Fam.End242.Case),
+  c ∈ F1.Fam.End242.allCasesR → F1.G.Holds (F1.Fam.End242.rule c) (F1.Fam.End242.consR c)
+'F1.Gen3.End242R.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/End242.lean + F1/Gen3/End242R/: 0
+== 2026-11-29 07:17:27 End242C
+F1.Gen3.End242C.all : ∀ (c : F1.Fam.End242.Case),
+  c ∈ F1.Fam.End242.allCasesC → F1.G.Holds (F1.Fam.End242.ruleC c) (F1.Fam.End242.consC c)
+'F1.Gen3.End242C.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/End242.lean + F1/Gen3/End242C/: 0
+== 2026-11-29 07:30:46 Yeq245
+F1.Gen3.Yeq245.all : ∀ (c : F1.Fam.Yeq245.Case),
+  c ∈ F1.Fam.Yeq245.allCases → F1.G.Holds (F1.Fam.Yeq245.rule c) (F1.Fam.Yeq245.cons c)
+'F1.Gen3.Yeq245.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Yeq245.lean + F1/Gen3/Yeq245/: 0
+== 2026-11-29 09:19:16 End242Z
+F1.Gen3.End242Z.all : ∀ (c : F1.Fam.End242.Case),
+  c ∈ F1.Fam.End242.allCases → F1.G.Holds (F1.Fam.End242.rule c) (F1.Fam.End242.cons c)
+'F1.Gen3.End242Z.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/End242.lean + F1/Gen3/End242Z/: 0
+== 2026-11-29 09:20:58 E2Fr
+F1.Gen3.E2Fr.all : ∀ (c : F1.Fam.Era2243.RCase),
+  c ∈ F1.Fam.Era2243.allCasesFr → F1.G.Holds (F1.Fam.Era2243.ruleFr c) (F1.Fam.Era2243.consFr c)
+'F1.Gen3.E2Fr.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2Fr/: 0
+== 2026-11-29 09:26:17 E2Rt
+F1.Gen3.E2Rt.all : ∀ (c : F1.Fam.Era2243.RCase),
+  c ∈ F1.Fam.Era2243.allCasesRt → F1.G.Holds (F1.Fam.Era2243.ruleRt c) (F1.Fam.Era2243.consRt c)
+'F1.Gen3.E2Rt.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2Rt/: 0
+== 2026-11-29 10:08:57 E2K
+F1.Gen3.E2K.all : ∀ (c : F1.Fam.Era2243.Case),
+  c ∈ F1.Fam.Era2243.allCasesK → F1.G.Holds (F1.Fam.Era2243.rule c) (F1.Fam.Era2243.cons c)
+'F1.Gen3.E2K.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2K/: 0
+== 2026-11-29 11:11:41 E2E
+F1.Gen3.E2E.all : ∀ (c : F1.Fam.Era2243.Case),
+  c ∈ F1.Fam.Era2243.allCasesE → F1.G.Holds (F1.Fam.Era2243.rule c) (F1.Fam.Era2243.cons c)
+'F1.Gen3.E2E.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2E/: 0
+== 2026-11-29 12:05:37 E2Z
+F1.Gen3.E2Z.all : ∀ (c : F1.Fam.Era2243.Case),
+  c ∈ F1.Fam.Era2243.allCasesZ → F1.G.Holds (F1.Fam.Era2243.rule c) (F1.Fam.Era2243.cons c)
+'F1.Gen3.E2Z.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2Z/: 0
+== 2026-11-29 12:07:06 B44 Top235 Base235 B238 B239 EraA240 EraU240 EraU240R B241 R228B R228L R228S End242Z End242R End242C Yeq245 E2K E2E E2Z E2Rt E2Fr
+F1.Gen3.B44.all : ∀ (c : F1.Fam.B44.Case), c ∈ F1.Fam.B44.allCases → F1.G.Holds (F1.Fam.B44.rule c) (F1.Fam.B44.cons c)
+'F1.Gen3.B44.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.Top235.all : ∀ (c : F1.Fam.Top235.Case),
+  c ∈ F1.Fam.Top235.allCases → F1.G.Holds (F1.Fam.Top235.rule c) (F1.Fam.Top235.cons c)
+'F1.Gen3.Top235.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.Base235.all : ∀ (c : F1.Fam.Base235.Case),
+  c ∈ F1.Fam.Base235.allCases → F1.G.Holds (F1.Fam.Base235.rule c) (F1.Fam.Base235.cons c)
+'F1.Gen3.Base235.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.B238.all : ∀ (c : F1.Fam.B238.Case),
+  c ∈ F1.Fam.B238.allCases → F1.G.Holds (F1.Fam.B238.rule c) (F1.Fam.B238.cons c)
+'F1.Gen3.B238.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.B239.all : ∀ (c : F1.Fam.B239.Case),
+  c ∈ F1.Fam.B239.allCases → F1.G.Holds (F1.Fam.B239.rule c) (F1.Fam.B239.cons c)
+'F1.Gen3.B239.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.EraA240.all : ∀ (c : F1.Fam.EraA240.Case),
+  c ∈ F1.Fam.EraA240.allCases → F1.G.Holds (F1.Fam.EraA240.rule c) (F1.Fam.EraA240.cons c)
+'F1.Gen3.EraA240.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.EraU240.all : ∀ (c : F1.Fam.EraU240.Case),
+  c ∈ F1.Fam.EraU240.allCases → F1.G.Holds (F1.Fam.EraU240.rule c) (F1.Fam.EraU240.cons c)
+'F1.Gen3.EraU240.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.EraU240R.all : ∀ (c : F1.Fam.EraU240.Case),
+  c ∈ F1.Fam.EraU240.allCasesR → F1.G.Holds (F1.Fam.EraU240.rule c) (F1.Fam.EraU240.consR c)
+'F1.Gen3.EraU240R.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.B241.all : ∀ (c : F1.Fam.B241.Case),
+  c ∈ F1.Fam.B241.allCases → F1.G.Holds (F1.Fam.B241.rule c) (F1.Fam.B241.cons c)
+'F1.Gen3.B241.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.R228B.all : ∀ (c : Int × Int × Int),
+  c ∈ F1.Fam.Round228.allCasesBand → F1.G.Holds (F1.Fam.Round228.ruleBand c) (F1.Fam.Round228.consBand c)
+'F1.Gen3.R228B.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.R228L.all : ∀ (c : Int × Int),
+  c ∈ F1.Fam.Round228.allCasesLine → F1.G.Holds (F1.Fam.Round228.ruleLine c) (F1.Fam.Round228.consLine c)
+'F1.Gen3.R228L.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.R228S.all : ∀ (c : Int × Int × Int),
+  c ∈ F1.Fam.Round228.allCasesSlack → F1.G.Holds (F1.Fam.Round228.ruleSlack c) (F1.Fam.Round228.consSlack c)
+'F1.Gen3.R228S.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.End242Z.all : ∀ (c : F1.Fam.End242.Case),
+  c ∈ F1.Fam.End242.allCases → F1.G.Holds (F1.Fam.End242.rule c) (F1.Fam.End242.cons c)
+'F1.Gen3.End242Z.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.End242R.all : ∀ (c : F1.Fam.End242.Case),
+  c ∈ F1.Fam.End242.allCasesR → F1.G.Holds (F1.Fam.End242.rule c) (F1.Fam.End242.consR c)
+'F1.Gen3.End242R.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.End242C.all : ∀ (c : F1.Fam.End242.Case),
+  c ∈ F1.Fam.End242.allCasesC → F1.G.Holds (F1.Fam.End242.ruleC c) (F1.Fam.End242.consC c)
+'F1.Gen3.End242C.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.Yeq245.all : ∀ (c : F1.Fam.Yeq245.Case),
+  c ∈ F1.Fam.Yeq245.allCases → F1.G.Holds (F1.Fam.Yeq245.rule c) (F1.Fam.Yeq245.cons c)
+'F1.Gen3.Yeq245.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.E2K.all : ∀ (c : F1.Fam.Era2243.Case),
+  c ∈ F1.Fam.Era2243.allCasesK → F1.G.Holds (F1.Fam.Era2243.rule c) (F1.Fam.Era2243.cons c)
+'F1.Gen3.E2K.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.E2E.all : ∀ (c : F1.Fam.Era2243.Case),
+  c ∈ F1.Fam.Era2243.allCasesE → F1.G.Holds (F1.Fam.Era2243.rule c) (F1.Fam.Era2243.cons c)
+'F1.Gen3.E2E.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.E2Z.all : ∀ (c : F1.Fam.Era2243.Case),
+  c ∈ F1.Fam.Era2243.allCasesZ → F1.G.Holds (F1.Fam.Era2243.rule c) (F1.Fam.Era2243.cons c)
+'F1.Gen3.E2Z.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.E2Rt.all : ∀ (c : F1.Fam.Era2243.RCase),
+  c ∈ F1.Fam.Era2243.allCasesRt → F1.G.Holds (F1.Fam.Era2243.ruleRt c) (F1.Fam.Era2243.consRt c)
+'F1.Gen3.E2Rt.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+F1.Gen3.E2Fr.all : ∀ (c : F1.Fam.Era2243.RCase),
+  c ∈ F1.Fam.Era2243.allCasesFr → F1.G.Holds (F1.Fam.Era2243.ruleFr c) (F1.Fam.Era2243.consFr c)
+'F1.Gen3.E2Fr.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden-token files in F1/Fam/B44.lean + F1/Gen3/B44/: 0
+forbidden-token files in F1/Fam/Top235.lean + F1/Gen3/Top235/: 0
+forbidden-token files in F1/Fam/Base235.lean + F1/Gen3/Base235/: 0
+forbidden-token files in F1/Fam/B238.lean + F1/Gen3/B238/: 0
+forbidden-token files in F1/Fam/B239.lean + F1/Gen3/B239/: 0
+forbidden-token files in F1/Fam/EraA240.lean + F1/Gen3/EraA240/: 0
+forbidden-token files in F1/Fam/EraU240.lean + F1/Gen3/EraU240/: 0
+forbidden-token files in F1/Fam/EraU240.lean + F1/Gen3/EraU240R/: 0
+forbidden-token files in F1/Fam/B241.lean + F1/Gen3/B241/: 0
+forbidden-token files in F1/Fam/Round228.lean + F1/Gen3/R228B/: 0
+forbidden-token files in F1/Fam/Round228.lean + F1/Gen3/R228L/: 0
+forbidden-token files in F1/Fam/Round228.lean + F1/Gen3/R228S/: 0
+forbidden-token files in F1/Fam/End242.lean + F1/Gen3/End242Z/: 0
+forbidden-token files in F1/Fam/End242.lean + F1/Gen3/End242R/: 0
+forbidden-token files in F1/Fam/End242.lean + F1/Gen3/End242C/: 0
+forbidden-token files in F1/Fam/Yeq245.lean + F1/Gen3/Yeq245/: 0
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2K/: 0
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2E/: 0
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2Z/: 0
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2Rt/: 0
+forbidden-token files in F1/Fam/Era2243.lean + F1/Gen3/E2Fr/: 0

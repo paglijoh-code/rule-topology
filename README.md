@@ -2,6 +2,8 @@
 
 Code, data and Lean 4 proofs for the paper *Square-root outcome walls in two-heap push-subtraction games, with Lean 4 proofs* by Johnny Paglino. MIT license.
 
+The folder `f1-family/` belongs to a second paper, *A one-parameter family of square-root outcome walls: ({1,2,n,n+1}, n) for every n ≡ 5 (mod 6)*: its Lean 4 checks and the Python programs they check. See `f1-family/README.md`.
+
 ## What is proved and what is not
 
 **Proved in Lean 4** (axioms `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`, no `native_decide`), in the main library:
@@ -43,6 +45,8 @@ Everything under `experiments/` is computation; nothing there is proved in Lean.
 - `certgen/`: the untrusted generator of wall certificates and of their Lean sources. Format: `docs/certificate-format.md`.
 - `certificates/`: the 48 certificates found (xz-compressed JSON), `walls.csv`, `generator_summary.jsonl`, the digests and the recorded logs. The 48 are the 34 LEAN and 13 PENDING walls and one COMP wall whose certificate is incomplete.
 - `experiments/`: scripts and recorded outputs of the computations in the paper. `sqrt_model` (the row model and its test against brute force), `census_8` and `census_10` (wall scans), `prediction` (second census and its preregistration), `three_heaps` and `column_periods`, `game_classes`, `rule_graph_laws`, `rule_graphs`; the scripts at the top level are the census of pairs, certificates for it, and the first experiments. Build the C programs with `make -C experiments`; scripts run from their folder or from `experiments/`, some for hours. Large intermediate tables are not included. Quick tests: `census_8/test_wallscan.py`, `three_heaps/selftest.py`, `game_classes/test_classes.py`, `rule_graphs/test_rule_graphs.py`; and the row model against brute force: `sqrt_model/rowgen 24000 800 1,2,5,6 5 /tmp/R.bin`, then `SQ_TMP=/tmp python3 sqrt_model/verify_bf.py 2000`.
+
+- `f1-family/`: Lean 4 checks and Python programs for the second paper (own README).
 
 ## Checking
 
