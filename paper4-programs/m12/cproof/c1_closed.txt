@@ -1,0 +1,3 @@
+concrete run rows 3000 .. 2500000  table checks 0 mismatches 0  jumps 1368  0s
+  replay from jump 1343 (a 2455785, r 5, unit [0, 7, 5], NMIN 1): CLOSED  counters [4, 100+35N, 61+25N] -> [4, 135+35N, 86+25N]  rows 1077090+308700N, 630 jumps, 2 returns
+THEOREM (machine): state K0 at row 2455785 with counters t(n1) = [4, 135, 86]; for every N >= 1 the state K0 with counters [4, 100+35N, 61+25N] returns (after 2 visits to K0) to K0 with N+1; that takes 1077090+308700N rows

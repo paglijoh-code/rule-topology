@@ -1,0 +1,1 @@
+{"key": "2,4,5,9,12,14_6", "S": [2, 4, 5, 9, 12, 14], "n": 6, "q": 46, "p": 24, "window": [100000, 193615, 4242], "viol": 0, "P": 92, "objects_hist": {"1": 1016}, "layers": [316, 0], "span": [101.0, 245.0, 2701.0], "class": "Z?", "hwact": 122.5, "tile_tests": [[3497, 7868], [1071, 15896], [3639, 24108]], "why": "boundary tile does not repeat within 3 round trips in this window"}

@@ -1,0 +1,1 @@
+{"key": "4,5,6,11,12_5", "S": [4, 5, 6, 11, 12], "n": 5, "q": 17, "p": 35, "window": [100000, 130892, 1781], "viol": 0, "P": 34, "objects_hist": {"1": 86, "2": 821}, "layers": [0, 0], "span": [598.0, 733.0, 1079.0], "class": "MF", "why": "moving activity spans 733 of 1079 columns in flight (90th percentile): several separate fronts"}

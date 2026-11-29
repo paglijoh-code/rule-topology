@@ -1,0 +1,324 @@
+=== 1,2,11,12_11
+wall 1,2,11,12_11 S [1, 2, 11, 12] n 11 q 13 p 55 | B 55 Theta 130 L0 5385 T0 5320 | U_0 = 108293.00, Uend 248688, W 4634
+H_0 = 2265 (E_0 = 2250.77, c_0 = 14.23) | max e on u < U_0: 2210 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..122027: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-55, 0]; on a >= rho_1: [-55, 0]; claimed window [1 - B, 1 + D_pre]... read as [-55, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 56.00 max 56.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 112)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2665; mu_j range [2665, 2665]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 56)
+mu_j values: [2665] | last 10 mu_j: [2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665]
+second differences of rho_j: [65]
+       26.66 real        26.23 user         0.07 sys
+=== 1,2,3,5,6,8,9,10,12_5
+wall 1,2,3,5,6,8,9,10,12_5 S [1, 2, 3, 5, 6, 8, 9, 10, 12] n 5 q 11 p 15 | B 15 Theta 66 L0 3821 T0 3788 | U_0 = 106327.00, Uend 200438, W 1763
+H_0 = 872 (E_0 = 860.91, c_0 = 11.09) | max e on u < U_0: 857 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..99337: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-15, 0]; on a >= rho_1: [-15, 0]; claimed window [1 - B, 1 + D_pre]... read as [-15, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 15.00 max 15.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 32)
+lambda = Theta/2 = 33; mu_bar = (L0 - B)/2 = 1903; mu_j range [1903, 1903]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 16)
+mu_j values: [1903] | last 10 mu_j: [1903, 1903, 1903, 1903, 1903, 1903, 1903, 1903, 1903, 1903]
+second differences of rho_j: [33]
+       13.07 real        12.94 user         0.04 sys
+=== 1,2,4,7,9,10,12_7
+wall 1,2,4,7,9,10,12_7 S [1, 2, 4, 7, 9, 10, 12] n 7 q 11 p 14 | B 14 Theta 44 L0 3072 T0 3050 | U_0 = 104903.00, Uend 178665, W 1877
+H_0 = 990 (E_0 = 970.45, c_0 = 19.55) | max e on u < U_0: 976 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..88394: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-14, 0]; on a >= rho_1: [-14, 0]; claimed window [1 - B, 1 + D_pre]... read as [-14, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 15.00 max 15.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 30)
+lambda = Theta/2 = 22; mu_bar = (L0 - B)/2 = 1529; mu_j range [1529, 1529]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 15)
+mu_j values: [1529] | last 10 mu_j: [1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529]
+second differences of rho_j: [22]
+       12.08 real        11.43 user         0.08 sys
+=== 1,2,4,9,10,12_7
+wall 1,2,4,9,10,12_7 S [1, 2, 4, 9, 10, 12] n 7 q 11 p 14 | B 14 Theta 44 L0 3072 T0 3050 | U_0 = 104592.00, Uend 178354, W 1875
+H_0 = 991 (E_0 = 970.45, c_0 = 20.55) | max e on u < U_0: 977 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..88239: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-14, 0]; on a >= rho_1: [-14, 0]; claimed window [1 - B, 1 + D_pre]... read as [-14, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 15.00 max 15.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 30)
+lambda = Theta/2 = 22; mu_bar = (L0 - B)/2 = 1529; mu_j range [1529, 1529]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 15)
+mu_j values: [1529] | last 10 mu_j: [1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529]
+second differences of rho_j: [22]
+       11.33 real        11.18 user         0.04 sys
+=== 1,2,5,11,12_11
+wall 1,2,5,11,12_11 S [1, 2, 5, 11, 12] n 11 q 13 p 55 | B 55 Theta 130 L0 5385 T0 5320 | U_0 = 108319.00, Uend 248714, W 4634
+H_0 = 2265 (E_0 = 2250.77, c_0 = 14.23) | max e on u < U_0: 2210 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..122040: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-55, 0]; on a >= rho_1: [-55, 0]; claimed window [1 - B, 1 + D_pre]... read as [-55, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 56.00 max 56.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 112)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2665; mu_j range [2665, 2665]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 56)
+mu_j values: [2665] | last 10 mu_j: [2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665]
+second differences of rho_j: [65]
+       27.35 real        26.70 user         0.08 sys
+=== 1,2,5,6,12_5
+wall 1,2,5,6,12_5 S [1, 2, 5, 6, 12] n 5 q 7 p 10 | B 10 Theta 28 L0 2418 T0 2404 | U_0 = 102978.00, Uend 159646, W 1626
+H_0 = 864 (E_0 = 858.57, c_0 = 5.43) | max e on u < U_0: 854 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..79010: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-10, 0]; on a >= rho_1: [-10, 0]; claimed window [1 - B, 1 + D_pre]... read as [-10, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 10.00 max 10.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 22)
+lambda = Theta/2 = 14; mu_bar = (L0 - B)/2 = 1204; mu_j range [1204, 1204]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 11)
+mu_j values: [1204] | last 10 mu_j: [1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204]
+second differences of rho_j: [14]
+        9.33 real         9.09 user         0.04 sys
+=== 1,2,5,6,9,12_5
+wall 1,2,5,6,9,12_5 S [1, 2, 5, 6, 9, 12] n 5 q 7 p 10 | B 10 Theta 28 L0 2418 T0 2404 | U_0 = 102978.00, Uend 159646, W 1626
+H_0 = 864 (E_0 = 858.57, c_0 = 5.43) | max e on u < U_0: 854 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..79010: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-10, 0]; on a >= rho_1: [-10, 0]; claimed window [1 - B, 1 + D_pre]... read as [-10, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 10.00 max 10.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 22)
+lambda = Theta/2 = 14; mu_bar = (L0 - B)/2 = 1204; mu_j range [1204, 1204]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 11)
+mu_j values: [1204] | last 10 mu_j: [1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204, 1204]
+second differences of rho_j: [14]
+        9.85 real         9.38 user         0.04 sys
+=== 1,2,5,8,11,12_11
+wall 1,2,5,8,11,12_11 S [1, 2, 5, 8, 11, 12] n 11 q 13 p 55 | B 55 Theta 130 L0 5385 T0 5320 | U_0 = 108319.00, Uend 248714, W 4634
+H_0 = 2265 (E_0 = 2250.77, c_0 = 14.23) | max e on u < U_0: 2210 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..122040: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-55, 0]; on a >= rho_1: [-55, 0]; claimed window [1 - B, 1 + D_pre]... read as [-55, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 56.00 max 56.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 112)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2665; mu_j range [2665, 2665]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 56)
+mu_j values: [2665] | last 10 mu_j: [2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665]
+second differences of rho_j: [65]
+       28.07 real        27.10 user         0.09 sys
+=== 1,2,7,9,10,12_7
+wall 1,2,7,9,10,12_7 S [1, 2, 7, 9, 10, 12] n 7 q 11 p 14 | B 14 Theta 44 L0 3072 T0 3050 | U_0 = 104771.00, Uend 178533, W 1876
+H_0 = 990 (E_0 = 970.45, c_0 = 19.55) | max e on u < U_0: 976 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..88328: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-14, 0]; on a >= rho_1: [-14, 0]; claimed window [1 - B, 1 + D_pre]... read as [-14, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 15.00 max 15.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 30)
+lambda = Theta/2 = 22; mu_bar = (L0 - B)/2 = 1529; mu_j range [1529, 1529]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 15)
+mu_j values: [1529] | last 10 mu_j: [1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529, 1529]
+second differences of rho_j: [22]
+       11.18 real        10.99 user         0.04 sys
+=== 1,2,8,11,12_11
+wall 1,2,8,11,12_11 S [1, 2, 8, 11, 12] n 11 q 13 p 55 | B 55 Theta 130 L0 5385 T0 5320 | U_0 = 108293.00, Uend 248688, W 4634
+H_0 = 2265 (E_0 = 2250.77, c_0 = 14.23) | max e on u < U_0: 2210 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..122027: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-55, 0]; on a >= rho_1: [-55, 0]; claimed window [1 - B, 1 + D_pre]... read as [-55, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 56.00 max 56.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 112)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2665; mu_j range [2665, 2665]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 56)
+mu_j values: [2665] | last 10 mu_j: [2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665, 2665]
+second differences of rho_j: [65]
+       27.15 real        26.50 user         0.08 sys
+=== 1,2,9,11_7
+wall 1,2,9,11_7 S [1, 2, 9, 11] n 7 q 11 p 35 | B 35 Theta 110 L0 4919 T0 4864 | U_0 = 106175.00, Uend 232584, W 3181
+H_0 = 1584 (E_0 = 1547.64, c_0 = 36.36) | max e on u < U_0: 1549 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..114701: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-35, 0]; on a >= rho_1: [-35, 0]; claimed window [1 - B, 1 + D_pre]... read as [-35, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 35.00 max 35.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 72)
+lambda = Theta/2 = 55; mu_bar = (L0 - B)/2 = 2442; mu_j range [2442, 2442]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 36)
+mu_j values: [2442] | last 10 mu_j: [2442, 2442, 2442, 2442, 2442, 2442, 2442, 2442, 2442, 2442]
+second differences of rho_j: [55]
+       19.25 real        18.79 user         0.06 sys
+=== 1,4,9,12_11
+wall 1,4,9,12_11 S [1, 4, 9, 12] n 11 q 13 p 44 | B 44 Theta 104 L0 4776 T0 4724 | U_0 = 107081.00, Uend 229227, W 4011
+H_0 = 2023 (E_0 = 1998.62, c_0 = 24.38) | max e on u < U_0: 1979 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..112608: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-44, 0]; on a >= rho_1: [-44, 0]; claimed window [1 - B, 1 + D_pre]... read as [-44, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 44.00 max 44.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 90)
+lambda = Theta/2 = 52; mu_bar = (L0 - B)/2 = 2366; mu_j range [2366, 2366]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 45)
+mu_j values: [2366] | last 10 mu_j: [2366, 2366, 2366, 2366, 2366, 2366, 2366, 2366, 2366, 2366]
+second differences of rho_j: [52]
+       22.12 real        21.65 user         0.07 sys
+=== 2,3,4,10,12_10
+wall 2,3,4,10,12_10 S [2, 3, 4, 10, 12] n 10 q 14 p 20 | B 20 Theta 56 L0 3436 T0 3408 | U_0 = 102896.00, Uend 186822, W 2354
+H_0 = 1263 (E_0 = 1217.14, c_0 = 45.86) | max e on u < U_0: 1243 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..92234: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-20, 0]; on a >= rho_1: [-20, 0]; claimed window [1 - B, 1 + D_pre]... read as [-20, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 21.00 max 21.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 42)
+lambda = Theta/2 = 28; mu_bar = (L0 - B)/2 = 1708; mu_j range [1708, 1708]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 21)
+mu_j values: [1708] | last 10 mu_j: [1708, 1708, 1708, 1708, 1708, 1708, 1708, 1708, 1708, 1708]
+second differences of rho_j: [28]
+       12.69 real        12.56 user         0.04 sys
+=== 2,3,4,5,10,13_11
+wall 2,3,4,5,10,13_11 S [2, 3, 4, 5, 10, 13] n 11 q 15 p 22 | B 22 Theta 60 L0 3562 T0 3532 | U_0 = 103233.00, Uend 190645, W 2514
+H_0 = 1351 (E_0 = 1295.07, c_0 = 55.93) | max e on u < U_0: 1329 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..94065: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-22, 0]; on a >= rho_1: [-22, 0]; claimed window [1 - B, 1 + D_pre]... read as [-22, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 22.00 max 22.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 46)
+lambda = Theta/2 = 30; mu_bar = (L0 - B)/2 = 1770; mu_j range [1770, 1770]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 23)
+mu_j values: [1770] | last 10 mu_j: [1770, 1770, 1770, 1770, 1770, 1770, 1770, 1770, 1770, 1770]
+second differences of rho_j: [30]
+       13.69 real        13.49 user         0.04 sys
+=== 2,3,4,9,10,11_9
+wall 2,3,4,9,10,11_9 S [2, 3, 4, 9, 10, 11] n 9 q 13 p 45 | B 45 Theta 130 L0 5349 T0 5284 | U_0 = 106891.00, Uend 246530, W 3820
+H_0 = 1843 (E_0 = 1829.08, c_0 = 13.92) | max e on u < U_0: 1798 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..121355: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-45, 0]; on a >= rho_1: [-45, 0]; claimed window [1 - B, 1 + D_pre]... read as [-45, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 46.00 max 46.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 92)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2652; mu_j range [2652, 2652]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 46)
+mu_j values: [2652] | last 10 mu_j: [2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652]
+second differences of rho_j: [65]
+       22.29 real        22.05 user         0.05 sys
+=== 2,3,4,9,11_9
+wall 2,3,4,9,11_9 S [2, 3, 4, 9, 11] n 9 q 13 p 45 | B 45 Theta 130 L0 5349 T0 5284 | U_0 = 106891.00, Uend 246530, W 3820
+H_0 = 1843 (E_0 = 1829.08, c_0 = 13.92) | max e on u < U_0: 1798 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..121355: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-45, 0]; on a >= rho_1: [-45, 0]; claimed window [1 - B, 1 + D_pre]... read as [-45, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 46.00 max 46.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 92)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2652; mu_j range [2652, 2652]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 46)
+mu_j values: [2652] | last 10 mu_j: [2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652]
+second differences of rho_j: [65]
+       22.49 real        22.31 user         0.06 sys
+=== 2,3,6,7,10,11_7
+wall 2,3,6,7,10,11_7 S [2, 3, 6, 7, 10, 11] n 7 q 13 p 35 | B 35 Theta 130 L0 5313 T0 5248 | U_0 = 105716.00, Uend 244599, W 3019
+H_0 = 1425 (E_0 = 1412.92, c_0 = 12.08) | max e on u < U_0: 1390 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..120790: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-35, 0]; on a >= rho_1: [-35, 0]; claimed window [1 - B, 1 + D_pre]... read as [-35, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 35.00 max 35.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 72)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2639; mu_j range [2639, 2639]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 36)
+mu_j values: [2639] | last 10 mu_j: [2639, 2639, 2639, 2639, 2639, 2639, 2639, 2639, 2639, 2639]
+second differences of rho_j: [65]
+       18.99 real        18.86 user         0.05 sys
+=== 2,4,10,12_5
+wall 2,4,10,12_5 S [2, 4, 10, 12] n 5 q 14 p 20 | B 20 Theta 56 L0 3436 T0 3408 | U_0 = 103402.00, Uend 187328, W 2356
+H_0 = 1228 (E_0 = 1217.14, c_0 = 10.86) | max e on u < U_0: 1208 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..92486: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-20, 0]; on a >= rho_1: [-20, 0]; claimed window [1 - B, 1 + D_pre]... read as [-20, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 20.00 max 20.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 42)
+lambda = Theta/2 = 28; mu_bar = (L0 - B)/2 = 1708; mu_j range [1708, 1708]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 21)
+mu_j values: [1708] | last 10 mu_j: [1708, 1708, 1708, 1708, 1708, 1708, 1708, 1708, 1708, 1708]
+second differences of rho_j: [28]
+       11.72 real        11.63 user         0.04 sys
+=== 2,4,9,10,11_9
+wall 2,4,9,10,11_9 S [2, 4, 9, 10, 11] n 9 q 13 p 45 | B 45 Theta 130 L0 5349 T0 5284 | U_0 = 106445.00, Uend 246084, W 3817
+H_0 = 1843 (E_0 = 1829.08, c_0 = 13.92) | max e on u < U_0: 1798 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..121133: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-45, 0]; on a >= rho_1: [-45, 0]; claimed window [1 - B, 1 + D_pre]... read as [-45, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 46.00 max 46.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 92)
+lambda = Theta/2 = 65; mu_bar = (L0 - B)/2 = 2652; mu_j range [2652, 2652]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 46)
+mu_j values: [2652] | last 10 mu_j: [2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652, 2652]
+second differences of rho_j: [65]
+       21.19 real        21.06 user         0.05 sys
+=== 2,5,8,11_9
+wall 2,5,8,11_9 S [2, 5, 8, 11] n 9 q 13 p 36 | B 36 Theta 104 L0 4716 T0 4664 | U_0 = 104505.00, Uend 225391, W 3300
+H_0 = 1636 (E_0 = 1614.46, c_0 = 21.54) | max e on u < U_0: 1600 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..111045: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-36, 0]; on a >= rho_1: [-36, 0]; claimed window [1 - B, 1 + D_pre]... read as [-36, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 37.00 max 37.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 74)
+lambda = Theta/2 = 52; mu_bar = (L0 - B)/2 = 2340; mu_j range [2340, 2340]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 37)
+mu_j values: [2340] | last 10 mu_j: [2340, 2340, 2340, 2340, 2340, 2340, 2340, 2340, 2340, 2340]
+second differences of rho_j: [52]
+       17.30 real        17.23 user         0.04 sys
+=== 2,5,9,10,13,14_9
+wall 2,5,9,10,13,14_9 S [2, 5, 9, 10, 13, 14] n 9 q 19 p 72 | B 72 Theta 304 L0 8546 T0 8394 | U_0 = 115075.00, Uend 358391, W 4798
+H_0 = 2011 (E_0 = 1988.05, c_0 = 22.95) | max e on u < U_0: 1939 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..176796: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-72, 0]; on a >= rho_1: [-72, 0]; claimed window [1 - B, 1 + D_pre]... read as [-72, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 72.00 max 72.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 146)
+lambda = Theta/2 = 152; mu_bar = (L0 - B)/2 = 4237; mu_j range [4237, 4237]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 73)
+mu_j values: [4237] | last 10 mu_j: [4237, 4237, 4237, 4237, 4237, 4237, 4237, 4237, 4237, 4237]
+second differences of rho_j: [152]
+       37.65 real        37.37 user         0.08 sys
+=== 2,5,9,10,14_9
+wall 2,5,9,10,14_9 S [2, 5, 9, 10, 14] n 9 q 19 p 72 | B 72 Theta 304 L0 8470 T0 8318 | U_0 = 112479.00, Uend 354199, W 4772
+H_0 = 1993 (E_0 = 1970.05, c_0 = 22.95) | max e on u < U_0: 1921 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..174713: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-72, 0]; on a >= rho_1: [-72, 0]; claimed window [1 - B, 1 + D_pre]... read as [-72, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 72.00 max 72.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 146)
+lambda = Theta/2 = 152; mu_bar = (L0 - B)/2 = 4199; mu_j range [4199, 4199]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 73)
+mu_j values: [4199] | last 10 mu_j: [4199, 4199, 4199, 4199, 4199, 4199, 4199, 4199, 4199, 4199]
+second differences of rho_j: [152]
+       36.88 real        36.54 user         0.09 sys
+=== 3,4,8,9,13_9
+wall 3,4,8,9,13_9 S [3, 4, 8, 9, 13] n 9 q 17 p 63 | B 63 Theta 238 L0 7305 T0 7186 | U_0 = 107388.00, Uend 310783, W 4428
+H_0 = 1922 (E_0 = 1902.18, c_0 = 19.82) | max e on u < U_0: 1859 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..153177: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-63, 0]; on a >= rho_1: [-63, 0]; claimed window [1 - B, 1 + D_pre]... read as [-63, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 64.00 max 64.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 128)
+lambda = Theta/2 = 119; mu_bar = (L0 - B)/2 = 3621; mu_j range [3621, 3621]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 64)
+mu_j values: [3621] | last 10 mu_j: [3621, 3621, 3621, 3621, 3621, 3621, 3621, 3621, 3621, 3621]
+second differences of rho_j: [119]
+       30.19 real        30.02 user         0.07 sys
+=== 3,8,9,14,15_7
+wall 3,8,9,14,15_7 S [3, 8, 9, 14, 15] n 7 q 23 p 63 | B 63 Theta 414 L0 9861 T0 9654 | U_0 = 111897.00, Uend 405928, W 3903
+H_0 = 1497 (E_0 = 1469.09, c_0 = 27.91) | max e on u < U_0: 1434 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..201012: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-63, 0]; on a >= rho_1: [-63, 0]; claimed window [1 - B, 1 + D_pre]... read as [-63, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 64.00 max 64.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 128)
+lambda = Theta/2 = 207; mu_bar = (L0 - B)/2 = 4899; mu_j range [4899, 4899]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 64)
+mu_j values: [4899] | last 10 mu_j: [4899, 4899, 4899, 4899, 4899, 4899, 4899, 4899, 4899, 4899]
+second differences of rho_j: [207]
+       36.22 real        36.05 user         0.08 sys
+=== 4,5,7,12,15_5
+wall 4,5,7,12,15_5 S [4, 5, 7, 12, 15] n 5 q 19 p 30 | B 30 Theta 228 L0 7250 T0 7136 | U_0 = 110113.00, Uend 310253, W 2306
+H_0 = 963 (E_0 = 938.95, c_0 = 24.05) | max e on u < U_0: 933 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..153973: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-30, 0]; on a >= rho_1: [-30, 0]; claimed window [1 - B, 1 + D_pre]... read as [-30, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 30.00 max 30.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 62)
+lambda = Theta/2 = 114; mu_bar = (L0 - B)/2 = 3610; mu_j range [3610, 3610]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 31)
+mu_j values: [3610] | last 10 mu_j: [3610, 3610, 3610, 3610, 3610, 3610, 3610, 3610, 3610, 3610]
+second differences of rho_j: [114]
+       19.67 real        19.53 user         0.05 sys
+=== 9,10,11,12,13,14_5
+wall 9,10,11,12,13,14_5 S [9, 10, 11, 12, 13, 14] n 5 q 23 p 45 | B 45 Theta 414 L0 9981 T0 9774 | U_0 = 114720.00, Uend 411271, W 2881
+H_0 = 1081 (E_0 = 1062.39, c_0 = 18.61) | max e on u < U_0: 1036 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..204195: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-45, 0]; on a >= rho_1: [-45, 0]; claimed window [1 - B, 1 + D_pre]... read as [-45, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 45.00 max 45.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 92)
+lambda = Theta/2 = 207; mu_bar = (L0 - B)/2 = 4968; mu_j range [4968, 4968]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 46)
+mu_j values: [4968] | last 10 mu_j: [4968, 4968, 4968, 4968, 4968, 4968, 4968, 4968, 4968, 4968]
+second differences of rho_j: [207]
+       30.44 real        30.30 user         0.07 sys
+=== 9,10,11,13,14_5
+wall 9,10,11,13,14_5 S [9, 10, 11, 13, 14] n 5 q 23 p 45 | B 45 Theta 414 L0 9797 T0 9590 | U_0 = 110396.00, Uend 403083, W 2856
+H_0 = 1061 (E_0 = 1042.39, c_0 = 18.61) | max e on u < U_0: 1016 -> D_pre = 0
+G-R part 2: window max - (H_0 + jB), j = 0..20: all 0
+BRIDGE A.2(2) M1(a) = 1 + ebar(2a + M1(a) - 1) on a = 312..200113: True
+R2: M1 - (Bk + H_0 + 1) on a >= rho_0: [-45, 0]; on a >= rho_1: [-45, 0]; claimed window [1 - B, 1 + D_pre]... read as [-45, 0]
+   (T272 (b) states Bk + H_0 + 1 - B <= M1 <= Bk + H_0 + 1 + D_pre, i.e. xi in [-B, D_pre])  holds on a >= rho_1: True | on a >= rho_0: True
+eta_j = 2 rho_j - U_j + Bj + H_0: min 45.00 max 45.00 width 0.00 (claimed interval width <= 2B + 2 + D_pre = 92)
+lambda = Theta/2 = 207; mu_bar = (L0 - B)/2 = 4876; mu_j range [4876, 4876]; max |mu_j - mu_bar| = 0 (claimed <= B + 1 + D_pre/2 = 46)
+mu_j values: [4876] | last 10 mu_j: [4876, 4876, 4876, 4876, 4876, 4876, 4876, 4876, 4876, 4876]
+second differences of rho_j: [207]
+       29.47 real        29.32 user         0.07 sys
