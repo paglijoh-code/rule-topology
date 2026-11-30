@@ -1,0 +1,31 @@
+wall A S [1, 2, 5, 6, 12] n 5 | Z window u in [101300,108500], d < 1500 | Lemma C check-strip violations: 0
+PASS R1 held-column check (Lemma C check strip): 0 violations, so the window is the exact F-continuation | 0 violations
+PASS R5 anchoring: strip (G2) certified with lam0 = 75; a1 = 312 >= m = 12; u* = 3300 >= 2a1 + lam0 + 2m = 723
+skeleton: beta0 101936 beta1 104340 beta2 106772 | eps0 103138.0 eps1 105556.0 | E0 858.5714285714286 E1 868.5714285714286 | t_b (2404, 0) t_e (2418, 10) | B 10 Theta 28
+PASS R7a lattice: T0, Theta even; t_e, s_o, s_i in L; K_o,K_i >= 0; K_o*sig_o = K_i*sig_i
+PASS R7b tau_B | Theta and tau_E | Theta, both even
+PASS R7e periods in L: PA, PD even, n | PD, n | p (glueR2 review issue 2)
+PASS R6 geometry inequalities (23) | []
+PASS R1 F bulk solution on a period block 14x70; periods (2q,0),(p,p)
+PASS R7c t_e, (Theta,0), (tau_E,0) in Per(F)
+PASS Z = F for all d > 884 on every window row (edge), so tiles/strips are F out to the held end
+PASS R8 non-degeneracy: max e(u) over eps0-h_e <= u < eps1-h_e is 864 >= E1 - omega + m = 780.5714285714286
+PASS R2 P_L (periods (14,0),(0,10)) is a bulk solution on a period block
+PASS R2 Z = P_L on QL_0 | 0 of 798337 cells differ
+PASS R7d s_o, s_i, (Theta,0) in Per(P_L)
+PASS R2 P_R (periods (14,0),(0,10)) is a bulk solution on a period block
+PASS R2 Z = P_R on QR_0 | 0 of 818397 cells differ
+PASS R7d s_o, s_i, (Theta,0) in Per(P_R)
+PASS R9 rest periods of the phases: (tau_B,0) = (14,0) in Per(P_L), (tau_E,0) = (14,0) in Per(P_R)
+PASS R3 Z invariant on O_0 under s_o | 0 of 175325 cell pairs differ
+PASS R3 Z invariant on I_0 under s_i | 0 of 175325 cell pairs differ
+PASS R3 Z invariant on O_1 under s_o | 0 of 178127 cell pairs differ
+PASS R3 Z invariant on SB_0 under (tau_B,0) | 0 of 209171 cell pairs differ
+PASS R3 Z invariant on SE_0 under (tau_E,0) | 0 of 1524135 cell pairs differ
+PASS R4 Z = translate of Z on tile B_b + t_b | 0 of 180691 cells differ
+PASS R4 Z = translate of Z on tile B_e + t_e | 0 of 546721 cells differ
+PASS R4 Z = translate of Z on strip O_0 + t_b (inside O_1) | 0 of 176726 cells differ
+PASS R4 O_0 + t_b lies inside O_1
+RESULT wall A: ALL CONDITIONS HOLD | B = 10, Theta = 28, 4B^2/Theta = 100/7 (M(a)^2 ~ this times a), T0 = 2404
+prediction (Theorem G-R part 1, generation 2): Z = translate on B_b + t_b + (t_b+(Theta,0)) : 0 of 180691 cells differ
+prediction (Theorem G-R part 1, generation 2): Z = translate on B_e + t_e + (t_e+(Theta,0)) : 0 of 540911 cells differ

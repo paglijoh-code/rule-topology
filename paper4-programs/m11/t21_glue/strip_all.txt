@@ -1,0 +1,46 @@
+S [1, 2, 3, 5, 6, 8, 9, 10, 12] n 5 q 11 p 15 a1 312 | rows 0..311 certified pi-periodic, pi=15, max preperiod 153 | strip rows 300..311 = F for ALL d >= lam0 = 153 : True
+S [1, 2, 3, 6, 12, 14] n 5 q 14 p 50 a1 312 | rows 0..311 certified pi-periodic, pi=50, max preperiod 273 | strip rows 298..311 = F for ALL d >= lam0 = 260 : True
+S [1, 2, 4, 7, 9, 10, 12] n 7 q 11 p 14 a1 312 | rows 0..311 certified pi-periodic, pi=14, max preperiod 123 | strip rows 300..311 = F for ALL d >= lam0 = 123 : True
+S [1, 2, 4, 7, 12] n 12 q 42 p 36 a1 312 | rows 0..311 certified pi-periodic, pi=36, max preperiod 166 | strip rows 300..311 = F for ALL d >= lam0 = 158 : True
+S [1, 2, 4, 9, 10, 12] n 7 q 11 p 14 a1 312 | rows 0..311 certified pi-periodic, pi=14, max preperiod 138 | strip rows 300..311 = F for ALL d >= lam0 = 138 : True
+S [1, 2, 5, 6, 9, 12] n 5 q 7 p 10 a1 312 | rows 0..311 certified pi-periodic, pi=10, max preperiod 75 | strip rows 300..311 = F for ALL d >= lam0 = 75 : True
+S [1, 2, 5, 6, 11, 12] n 11 q 17 p 44 a1 312 | rows 0..311 certified pi-periodic, pi=44, max preperiod 219 | strip rows 300..311 = F for ALL d >= lam0 = 219 : True
+S [1, 2, 5, 6, 12] n 5 q 7 p 10 a1 312 | rows 0..311 certified pi-periodic, pi=10, max preperiod 75 | strip rows 300..311 = F for ALL d >= lam0 = 75 : True
+S [1, 2, 5, 8, 11, 12] n 11 q 13 p 55 a1 312 | rows 0..311 certified pi-periodic, pi=55, max preperiod 231 | strip rows 300..311 = F for ALL d >= lam0 = 231 : True
+S [1, 2, 5, 8, 12] n 12 q 13 p 36 a1 312 | rows 0..311 certified pi-periodic, pi=36, max preperiod 138 | strip rows 300..311 = F for ALL d >= lam0 = 138 : True
+S [1, 2, 5, 11, 12] n 11 q 13 p 55 a1 312 | rows 0..311 certified pi-periodic, pi=55, max preperiod 231 | strip rows 300..311 = F for ALL d >= lam0 = 231 : True
+S [1, 2, 5, 11, 12, 14] n 7 q 13 p 42 a1 312 | rows 0..311 certified pi-periodic, pi=42, max preperiod 136 | strip rows 298..311 = F for ALL d >= lam0 = 136 : True
+S [1, 2, 7, 9, 10, 12] n 7 q 11 p 14 a1 312 | rows 0..311 certified pi-periodic, pi=14, max preperiod 123 | strip rows 300..311 = F for ALL d >= lam0 = 123 : True
+S [1, 2, 8, 11, 12] n 11 q 13 p 55 a1 312 | rows 0..311 certified pi-periodic, pi=55, max preperiod 231 | strip rows 300..311 = F for ALL d >= lam0 = 231 : True
+S [1, 2, 8, 12] n 12 q 13 p 36 a1 312 | rows 0..311 certified pi-periodic, pi=36, max preperiod 162 | strip rows 300..311 = F for ALL d >= lam0 = 162 : True
+S [1, 2, 9, 11] n 7 q 11 p 35 a1 312 | rows 0..311 certified pi-periodic, pi=35, max preperiod 255 | strip rows 301..311 = F for ALL d >= lam0 = 255 : True
+S [1, 2, 11, 12] n 11 q 13 p 55 a1 312 | rows 0..311 certified pi-periodic, pi=55, max preperiod 231 | strip rows 300..311 = F for ALL d >= lam0 = 231 : True
+S [1, 4, 7, 15] n 7 q 8 p 35 a1 312 | rows 0..311 certified pi-periodic, pi=35, max preperiod 166 | strip rows 297..311 = F for ALL d >= lam0 = 166 : True
+S [1, 4, 9, 12] n 11 q 13 p 44 a1 312 | rows 0..311 certified pi-periodic, pi=44, max preperiod 176 | strip rows 300..311 = F for ALL d >= lam0 = 176 : True
+S [2, 3, 4, 5, 10, 13] n 11 q 15 p 22 a1 312 | rows 0..311 certified pi-periodic, pi=22, max preperiod 186 | strip rows 299..311 = F for ALL d >= lam0 = 186 : True
+S [2, 3, 4, 9, 10, 11] n 9 q 13 p 45 a1 312 | rows 0..311 certified pi-periodic, pi=45, max preperiod 179 | strip rows 301..311 = F for ALL d >= lam0 = 179 : True
+S [2, 3, 4, 9, 11] n 9 q 13 p 45 a1 312 | rows 0..311 certified pi-periodic, pi=45, max preperiod 179 | strip rows 301..311 = F for ALL d >= lam0 = 179 : True
+S [2, 3, 4, 10, 12] n 10 q 14 p 20 a1 312 | rows 0..311 certified pi-periodic, pi=20, max preperiod 164 | strip rows 300..311 = F for ALL d >= lam0 = 164 : True
+S [2, 3, 6, 7, 10, 11] n 7 q 13 p 35 a1 312 | rows 0..311 certified pi-periodic, pi=35, max preperiod 110 | strip rows 301..311 = F for ALL d >= lam0 = 110 : True
+S [2, 3, 6, 7, 14] n 11 q 136 p 110 a1 312 | rows 0..311 certified pi-periodic, pi=110, max preperiod 305 | strip rows 298..311 = F for ALL d >= lam0 = 305 : True
+S [2, 3, 7, 10, 14] n 7 q 17 p 21 a1 400 | rows 0..399 certified pi-periodic, pi=21, max preperiod 189 | strip rows 386..399 = F for ALL d >= lam0 = 189 : True
+S [2, 4, 5, 9, 12, 14] n 6 q 46 p 24 a1 312 | rows 0..311 certified pi-periodic, pi=24, max preperiod 374 | strip rows 298..311 = F for ALL d >= lam0 = 370 : True
+S [2, 4, 9, 10, 11] n 9 q 13 p 45 a1 312 | rows 0..311 certified pi-periodic, pi=90, max preperiod 224 | strip rows 301..311 = F for ALL d >= lam0 = 224 : True
+S [2, 4, 10, 12] n 5 q 14 p 20 a1 312 | rows 0..311 certified pi-periodic, pi=20, max preperiod 109 | strip rows 300..311 = F for ALL d >= lam0 = 109 : True
+S [2, 4, 10, 12] n 10 q 14 p 140 a1 312 | rows 0..311 certified pi-periodic, pi=140, max preperiod 109 | strip rows 300..311 = F for ALL d >= lam0 = 109 : True
+S [2, 5, 8, 11] n 9 q 13 p 36 a1 312 | rows 0..311 certified pi-periodic, pi=36, max preperiod 125 | strip rows 301..311 = F for ALL d >= lam0 = 125 : True
+S [2, 5, 9, 10, 13, 14] n 9 q 19 p 72 a1 312 | rows 0..311 certified pi-periodic, pi=72, max preperiod 212 | strip rows 298..311 = F for ALL d >= lam0 = 212 : True
+S [2, 5, 9, 10, 14] n 9 q 19 p 72 a1 312 | rows 0..311 certified pi-periodic, pi=72, max preperiod 266 | strip rows 298..311 = F for ALL d >= lam0 = 266 : True
+S [2, 7, 9, 12, 15] n 7 q 22 p 14 a1 312 | rows 0..311 certified pi-periodic, pi=14, max preperiod 209 | strip rows 297..311 = F for ALL d >= lam0 = 202 : True
+S [3, 4, 8, 9, 13] n 9 q 17 p 63 a1 312 | rows 0..311 certified pi-periodic, pi=252, max preperiod 411 | strip rows 299..311 = F for ALL d >= lam0 = 348 : True
+S [3, 4, 8, 9, 13, 14] n 9 q 17 p 63 a1 312 | rows 0..311 certified pi-periodic, pi=63, max preperiod 168 | strip rows 298..311 = F for ALL d >= lam0 = 168 : True
+S [3, 6, 10, 13, 15] n 5 q 16 p 25 a1 312 | rows 0..311 certified pi-periodic, pi=25, max preperiod 198 | strip rows 297..311 = F for ALL d >= lam0 = 198 : True
+S [3, 8, 9, 14, 15] n 7 q 23 p 63 a1 312 | rows 0..311 certified pi-periodic, pi=63, max preperiod 112 | strip rows 297..311 = F for ALL d >= lam0 = 105 : True
+S [4, 5, 6, 11, 12] n 5 q 17 p 35 a1 312 | rows 0..311 certified pi-periodic, pi=35, max preperiod 90 | strip rows 300..311 = F for ALL d >= lam0 = 90 : True
+S [4, 5, 7, 12, 15] n 5 q 19 p 30 a1 312 | rows 0..311 certified pi-periodic, pi=30, max preperiod 124 | strip rows 297..311 = F for ALL d >= lam0 = 124 : True
+S [4, 6, 7, 8, 9, 10, 11] n 7 q 15 p 14 a1 312 | rows 0..311 certified pi-periodic, pi=14, max preperiod 95 | strip rows 301..311 = F for ALL d >= lam0 = 95 : True
+S [4, 6, 7, 9, 10, 11] n 7 q 15 p 14 a1 312 | rows 0..311 certified pi-periodic, pi=14, max preperiod 109 | strip rows 301..311 = F for ALL d >= lam0 = 109 : True
+S [4, 6, 7, 9, 11] n 7 q 15 p 98 a1 312 | rows 0..311 certified pi-periodic, pi=98, max preperiod 375 | strip rows 301..311 = F for ALL d >= lam0 = 361 : True
+S [9, 10, 11, 12, 13, 14] n 5 q 23 p 45 a1 312 | rows 0..311 certified pi-periodic, pi=45, max preperiod 137 | strip rows 298..311 = F for ALL d >= lam0 = 137 : True
+S [9, 10, 11, 13, 14] n 5 q 23 p 45 a1 312 | rows 0..311 certified pi-periodic, pi=45, max preperiod 117 | strip rows 298..311 = F for ALL d >= lam0 = 112 : True
+( while read S n q p; do; a1=312 ; [ "$S" = "2,3,7,10,14" ] && a1=400 ; nice )  15.79s user 0.97s system 99% cpu 16.932 total
