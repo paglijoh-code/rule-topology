@@ -1,0 +1,33 @@
+certificate: {"S": [1, 2, 47, 48], "n": 47, "q": 49, "p": 1081, "a1": 312, "so": [49, 47], "si": [49, 47], "Ko": 23, "Ki": 23, "tauB": 98, "tauE": 98, "PA": 98, "PD": 94, "om": 1226, "rb": 2401, "re": 2401, "hb": 2557, "he": 2557, "wb": 3679, "we": 3679, "beta0": 75111, "T0": 20240, "T0scan": null, "W": 12696, "Uk": 72404, "Ue": 109159, "ustar": 12698, "dref": 6000}
+wall F1 S [1, 2, 47, 48] n 47 | Z window u in [72404,109159], d < 12696 | Lemma C check-strip violations: 0
+PASS R1 held-column check (Lemma C check strip): 0 violations, so the window is the exact F-continuation | 0 violations
+PASS R5 anchoring: strip (G2) certified with lam0 = 3290; a1 = 312 >= m = 48; u* = 12698 >= 2a1 + lam0 + 2m = 4010
+skeleton: beta0 75111 beta1 95351 beta2 117845 | eps0 85231.0 eps1 106598.0 | E0 9706.938775510203 E1 10787.938775510203 | t_b (20240, 0) t_e (21367, 1081) | B 1081 Theta 2254
+PASS R7a lattice: T0, Theta even; t_e, s_o, s_i in L; K_o,K_i >= 0; K_o*sig_o = K_i*sig_i
+PASS R7b tau_B | Theta and tau_E | Theta, both even
+PASS R7e periods in L: PA, PD even, n | PD, n | p (glueR2 review issue 2)
+PASS R6 geometry inequalities (23) | []
+PASS R1 F bulk solution on a period block 98x105938; periods (2q,0),(p,p)
+PASS R7c t_e, (Theta,0), (tau_E,0) in Per(F)
+PASS Z = F for all d > 10856 on every window row (edge), so tiles/strips are F out to the held end
+PASS R8 non-degeneracy: max e(u) over eps0-h_e <= u < eps1-h_e is 9775 >= E1 - omega + m = 9609.938775510203
+PASS R2 P_L (periods (98,0),(0,94)) is a bulk solution on a period block
+PASS R2 Z = P_L on QL_0 | 0 of 60844635 cells differ
+PASS R7d s_o, s_i, (Theta,0) in Per(P_L)
+PASS R2 P_R (periods (98,0),(0,94)) is a bulk solution on a period block
+PASS R2 Z = P_R on QR_0 | 0 of 79265172 cells differ
+PASS R7d s_o, s_i, (Theta,0) in Per(P_R)
+PASS R9 rest periods of the phases: (tau_B,0) = (98,0) in Per(P_L), (tau_E,0) = (98,0) in Per(P_R)
+PASS R3 Z invariant on O_0 under s_o | 0 of 12922148 cell pairs differ
+PASS R3 Z invariant on I_0 under s_i | 0 of 12922148 cell pairs differ
+PASS R3 Z invariant on O_1 under s_o | 0 of 15685575 cell pairs differ
+PASS R3 Z invariant on SB_0 under (tau_B,0) | 0 of 18823407 cell pairs differ
+PASS R3 Z invariant on SE_0 under (tau_E,0) | 0 of 51610712 cell pairs differ
+PASS R4 Z = translate of Z on tile B_b + t_b | 0 of 18823200 cells differ
+PASS R4 Z = translate of Z on tile B_e + t_e | 0 of 28577505 cells differ
+PASS R4 Z = translate of Z on strip O_0 + t_b (inside O_1) | 0 of 13042297 cells differ
+PASS R4 O_0 + t_b lies inside O_1
+RESULT wall F1: ALL CONDITIONS HOLD | B = 1081, Theta = 2254, 4B^2/Theta = 101614/49 (M(a)^2 ~ this times a), T0 = 20240
+prediction: window too short for B_b + t_b + (t_b+(Theta,0))
+prediction: window too short for B_e + t_e + (t_e+(Theta,0))
+EXTRA closed forms: fitted F = T32 F(a+s) for s in [0] | fitted P_L = T32 P_L(kappa) for kappa in [39] | fitted P_R = T32 P_R(kappa) for kappa in [15] | k0 = 6

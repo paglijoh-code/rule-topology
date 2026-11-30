@@ -4,8 +4,8 @@ Phi(a,J), J >= 0: tau = a - J, v = tau - a_f + N - 1 = h q + sigma (0 <= sigma <
  kind 'C' = comb C(m), 'D' = gap-7 comb D(m) = C(m) minus {m+4}, 'T' = C(-2) minus {n-3}.
 Run: nice .venv/bin/python -I m11/t223_lattice/phi223.py N1,N2,...   (prints per n: a_f, kR-free comparison on the B_b box
 and on the cone of the start strip; the first mismatch column per row)."""
-import sys
-sys.path.insert(0, "m11/t217_tiles")
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "t217_tiles"))
 def content(n, q, s, J):
     N = (n - 1) // 2
     if s <= N - 1:

@@ -20,7 +20,7 @@ def k0def(n): return 8 if n == 11 else 6
 def certov(n):
     """cert39's own override of zgen's reference row dref at this n (cert_n<n>.txt header; n = 41: 5000, 47: 6000, 53: 7000)."""
     import json, re
-    f = os.path.join(ROOT, "m11/t39_F1uniform/cert_n%d.txt" % n)
+    f = os.path.join(H, "..", "t39_F1uniform", "cert_n%d.txt" % n)
     if not os.path.exists(f): return {}
     dref = json.loads(open(f).readline().split("certificate:", 1)[1]).get("dref", 1200)
     return {} if dref == (1200 if n <= 23 else 3000) else {"dref": dref}
@@ -28,7 +28,7 @@ VIOL = {}
 def getwin(n, k0=None, Ukeep=None, strict=True):
     if k0 is None: k0 = k0def(n)
     D = c39.params(n, k0, **certov(n))
-    zs = open(os.path.join(ROOT, "m11/t21_glue/zgen.py")).read()
+    zs = open(os.path.join(H, "..", "t21_glue", "zgen.py")).read()
     if D["dref"] != 1200:
         for old, new in (("+1200+p+2", "+%d+p+2" % D["dref"]), ("d=1200+((c-1200)%p)", "d=%d+((c-%d)%%p)" % (D["dref"], D["dref"]))):
             assert zs.count(old) == 1; zs = zs.replace(old, new)
